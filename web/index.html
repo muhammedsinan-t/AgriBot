@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriBot - Your Agriculture Assistant</title>
+    <!-- Modern stylish fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="logo">🌱</div>
+            <div>
+                <h1>AgriBot</h1>
+                <p>Natural Language Agriculture Guide</p>
+            </div>
+        </header>
+        <div class="chat-box" id="chat-box">
+            <div class="message bot-message">
+                Hello there! I am AgriBot. I can help you with your agriculture-related questions like crops, weather, soil, and irrigation.
+            </div>
+            <!-- Chat messages will appear here -->
+        </div>
+        <div class="input-container">
+            <input type="text" id="user-input" placeholder="Ask me about farming..." autocomplete="off" />
+            <button id="send-btn">Send 🚜</button>
+        </div>
+    </div>
+    
+    <script src="/script.js"></script>
+</body>
+</html>
